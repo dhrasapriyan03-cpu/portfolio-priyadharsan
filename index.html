@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyadharsan D — CSE Student & Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Priyadharsan D, 2nd-year B.E. Computer Science and Engineering student at Sri Krishna College of Engineering and Technology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg3d" class="bg-3d-canvas" aria-hidden="true"></canvas>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Priyadharsan<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg id="themeIconSun" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Open to Software Development Internships
+          </div>
+          <h1>
+            Hi, I’m <span class="gradient-text">Priyadharsan D</span>
+          </h1>
+          <p class="hero-subtitle">
+            <strong>2nd-Year B.E. CSE Student</strong> at Sri Krishna College of Engineering and Technology (2025 – 2029), building web applications and exploring Data Structures, AI, and MongoDB/RAG systems.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#certificates" class="btn btn-secondary">View Certificates</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/dhrasapriyan03-cpu" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/priyadharsan-d-437476420/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://leetcode.com/u/_priyadharsan_/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LeetCode">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              LeetCode
+            </a>
+            <a href="mailto:dhrasapriyan03@gmail.com" class="social-pill" aria-label="Email">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+
+        <!-- Code Profile Card -->
+        <aside class="code-card" aria-label="Developer profile summary">
+          <div class="code-card-header">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="file-name">priyadharsan.json</span>
+          </div>
+          <pre class="code-body"><code>{
+  <span class="key">"name"</span>: <span class="str">"Priyadharsan D"</span>,
+  <span class="key">"degree"</span>: <span class="str">"B.E. CSE (2nd Year)"</span>,
+  <span class="key">"college"</span>: <span class="str">"SKCET, Coimbatore"</span>,
+  <span class="key">"batch"</span>: <span class="str">"2025 - 2029"</span>,
+  <span class="key">"focus"</span>: [
+    <span class="str">"Web Development"</span>,
+    <span class="str">"Data Structures &amp; Algorithms"</span>,
+    <span class="str">"AI / LLMs &amp; RAG"</span>
+  ],
+  <span class="key">"languages"</span>: [<span class="str">"Tamil"</span>, <span class="str">"English"</span>],
+  <span class="key">"seeking"</span>: <span class="bool">"SWE Internship"</span>
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / About &amp; Education</span>
+          <h2>Building Strong Fundamentals &amp; Real Projects</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <h3>About Me</h3>
+            <p>
+              I am a second-year B.E. Computer Science and Engineering student at <strong>Sri Krishna College of Engineering and Technology</strong>. I enjoy turning programming fundamentals into practical software and web applications.
+            </p>
+            <p>
+              Right now, I am sharpening my problem-solving skills on LeetCode, building interactive frontend and full-stack prototypes, and learning modern AI workflows including LLMs and Retrieval-Augmented Generation (RAG) with MongoDB.
+            </p>
+            <div class="mini-stats">
+              <div class="stat-box">
+                <span class="stat-value">2025–2029</span>
+                <span class="stat-label">B.E. CSE Batch</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value">1</span>
+                <span class="stat-label">Featured Project</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value">5+</span>
+                <span class="stat-label">Verified Certs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card education-card">
+            <h3>Education &amp; Profiles</h3>
+            <div class="edu-item">
+              <div class="edu-badge">2025 – 2029</div>
+              <h4>B.E. Computer Science and Engineering</h4>
+              <p class="edu-school">Sri Krishna College of Engineering and Technology (SKCET)</p>
+              <p class="edu-meta">Current Year: 2nd Year • Focus: Frontend Dev, DSA, Web Applications</p>
+            </div>
+
+            <div class="profile-links-list">
+              <a href="https://leetcode.com/u/_priyadharsan_/" target="_blank" rel="noopener noreferrer" class="profile-link-item">
+                <div>
+                  <strong>LeetCode</strong>
+                  <span>@ _priyadharsan_</span>
+                </div>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://github.com/dhrasapriyan03-cpu" target="_blank" rel="noopener noreferrer" class="profile-link-item">
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/dhrasapriyan03-cpu</span>
+                </div>
+                <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/priyadharsan-d-437476420/" target="_blank" rel="noopener noreferrer" class="profile-link-item">
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>Priyadharsan D</span>
+                </div>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / Technical Skills</span>
+          <h2>Tools, Languages &amp; Core Foundations</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3>Programming Languages</h3>
+            <div class="tag-group">
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Web Technologies</h3>
+            <div class="tag-group">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">React</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Databases &amp; AI</h3>
+            <div class="tag-group">
+              <span class="tag">MongoDB</span>
+              <span class="tag">RAG Apps</span>
+              <span class="tag">LLM Foundations</span>
+              <span class="tag">Data Science (Python)</span>
+              <span class="tag">AI Fundamentals</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Tools &amp; Core Strengths</h3>
+            <div class="tag-group">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Data Structures &amp; Algorithms</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Teamwork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 / Featured Projects</span>
+          <h2>What I’ve Been Building</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-type">Web App • Interactive Visualizer</span>
+              <a href="https://github.com/nithishr7273/autonomous-parking-visualizer" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="View Autonomous Parking Visualizer repository">
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Autonomous Parking Visualizer</h3>
+            <p>
+              Interactive web application for visualizing parking slots, obstacles, and collision-free vehicle path planning in real time.
+            </p>
+            <div class="tag-group">
+              <span class="tag tag-sm">React 19</span>
+              <span class="tag tag-sm">lucide-react</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header certs-header">
+          <div>
+            <span class="section-tag">04 / Certifications</span>
+            <h2>Verified Credentials &amp; Courses</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter certificates">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; LLMs</button>
+            <button class="filter-btn" data-filter="db" role="tab" aria-selected="false">Databases</button>
+            <button class="filter-btn" data-filter="foundations" role="tab" aria-selected="false">Foundations</button>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certsGrid">
+          <!-- Cert 1 -->
+          <article class="card cert-card" data-category="db ai">
+            <div class="cert-meta">
+              <span class="cert-issuer">MongoDB</span>
+              <span class="cert-date">Aug 05, 2026</span>
+            </div>
+            <h3>Building RAG Apps Using MongoDB</h3>
+            <p>Completed hands-on MongoDB skill credential focused on Retrieval-Augmented Generation workflows.</p>
+            <div class="cert-actions">
+              <a href="https://www.credly.com/badges/a497fdf5-a37e-4a67-9360-4d5bcab51885" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Verify on Credly ↗</a>
+              <button class="btn btn-sm btn-ghost view-cert-btn"
+                data-title="Building RAG Apps Using MongoDB"
+                data-issuer="MongoDB, Inc."
+                data-date="Aug 05, 2026"
+                data-verify="https://www.credly.com/badges/a497fdf5-a37e-4a67-9360-4d5bcab51885"
+                data-summary="MongoDB Skill badge covering Retrieval-Augmented Generation (RAG) architecture and vector search using MongoDB.">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Cert 2 -->
+          <article class="card cert-card" data-category="db">
+            <div class="cert-meta">
+              <span class="cert-issuer">MongoDB</span>
+              <span class="cert-date">Aug 05, 2026</span>
+            </div>
+            <h3>MongoDB Basics for Students</h3>
+            <p>Core document database modeling, CRUD operations, and querying fundamentals in MongoDB.</p>
+            <div class="cert-actions">
+              <a href="https://www.credly.com/badges/c309eeb9-c3e9-47bb-bce5-6e157c88719d" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Verify on Credly ↗</a>
+              <button class="btn btn-sm btn-ghost view-cert-btn"
+                data-title="MongoDB Basics for Students"
+                data-issuer="MongoDB, Inc."
+                data-date="Aug 05, 2026"
+                data-verify="https://www.credly.com/badges/c309eeb9-c3e9-47bb-bce5-6e157c88719d"
+                data-summary="MongoDB Skill badge certifying foundational NoSQL document storage and querying skills.">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Cert 3 -->
+          <article class="card cert-card" data-category="ai">
+            <div class="cert-meta">
+              <span class="cert-issuer">IndiaAI • Meta • Nasscom</span>
+              <span class="cert-date">Nov 24, 2026</span>
+            </div>
+            <h3>LLM for Young Developers: Advanced Course</h3>
+            <p>Completed advanced course on Large Language Models via AICTE, IndiaAI, Meta, and FutureSkills Prime.</p>
+            <div class="cert-actions">
+              <button class="btn btn-sm btn-secondary view-cert-btn"
+                data-title="LLM for Young Developers: Advanced Course"
+                data-issuer="AICTE, IndiaAI, Meta &amp; IT-ITeS SSC Nasscom (FutureSkills Prime)"
+                data-date="24 Nov 2026"
+                data-verify=""
+                data-summary="Certificate of Participation for completing the advanced Large Language Models program for young developers.">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Cert 4 -->
+          <article class="card cert-card" data-category="ai">
+            <div class="cert-meta">
+              <span class="cert-issuer">IBM SkillsBuild</span>
+              <span class="cert-date">Mar 16, 2026</span>
+            </div>
+            <h3>Getting Started with Artificial Intelligence</h3>
+            <p>Completed IBM SkillsBuild learning plan on foundational Artificial Intelligence concepts and applications.</p>
+            <div class="cert-actions">
+              <a href="https://skills.yourlearning.ibm.com/certificate/PLAN-E624C2604060" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Verify Credential ↗</a>
+              <button class="btn btn-sm btn-ghost view-cert-btn"
+                data-title="Getting Started with Artificial Intelligence"
+                data-issuer="IBM SkillsBuild"
+                data-date="16 Mar 2026"
+                data-verify="https://skills.yourlearning.ibm.com/certificate/PLAN-E624C2604060"
+                data-summary="Credential ID: PLAN-E624C2604060. Covers core AI concepts, ethics, and real-world workflows.">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Cert 5 -->
+          <article class="card cert-card" data-category="ai foundations">
+            <div class="cert-meta">
+              <span class="cert-issuer">EY &amp; Microsoft</span>
+              <span class="cert-date">Verified Completion</span>
+            </div>
+            <h3>AI Skills Passport</h3>
+            <p>Completed general, employability, and technology modules offered jointly by EY and Microsoft.</p>
+            <div class="cert-actions">
+              <button class="btn btn-sm btn-secondary view-cert-btn"
+                data-title="AI Skills Passport"
+                data-issuer="EY and Microsoft"
+                data-date="Completed"
+                data-verify=""
+                data-summary="Completed general and employability sections covering Technology, Sustainability, and Business &amp; Entrepreneurship.">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Cert 6 -->
+          <article class="card cert-card" data-category="foundations">
+            <div class="cert-meta">
+              <span class="cert-issuer">Skill India &amp; Coursework</span>
+              <span class="cert-date">Foundations</span>
+            </div>
+            <h3>Data Science using Python &amp; Web Development</h3>
+            <p>Foundational certifications in Python for Data Science (Skill India) and Introduction to Web Development.</p>
+            <div class="cert-actions">
+              <button class="btn btn-sm btn-secondary view-cert-btn"
+                data-title="Data Science using Python &amp; Intro to Web Development"
+                data-issuer="Skill India / Foundational Coursework"
+                data-date="2025 – 2026"
+                data-verify=""
+                data-summary="Covers Python data manipulation basics and foundational HTML/CSS/JavaScript web development.">
+                View Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card contact-card">
+          <span class="section-tag">05 / Get In Touch</span>
+          <h2>Let’s Connect &amp; Collaborate</h2>
+          <p>
+            Looking for a motivated 2nd-year CSE student for a software development internship, hackathon team, or open-source project? Reach out anytime!
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:dhrasapriyan03@gmail.com" class="btn btn-primary">Email: dhrasapriyan03@gmail.com</a>
+            <button id="copyEmailBtn" class="btn btn-secondary" data-email="dhrasapriyan03@gmail.com">Copy Email</button>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/priyadharsan-d-437476420/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/dhrasapriyan03-cpu" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://leetcode.com/u/_priyadharsan_/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Priyadharsan D • B.E. CSE (2025 – 2029), SKCET</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Certificate Detail Modal -->
+  <div class="modal-backdrop hidden" id="certModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box card">
+      <div class="modal-header">
+        <span class="cert-issuer" id="modalIssuer">Issuer</span>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modalTitle">Certificate Title</h3>
+      <p class="modal-date" id="modalDate"></p>
+      <p class="modal-recipient">Awarded to: <strong>Priyadharsan D</strong></p>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-footer">
+        <a href="#" id="modalVerifyLink" target="_blank" rel="noopener noreferrer" class="btn btn-primary hidden">Open Official Verification ↗</a>
+        <button class="btn btn-secondary" id="modalDoneBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
